@@ -1,5 +1,6 @@
 # PR_RealitatVirtual
-# Planeta Figures
+
+# PLANETA FIGURES
 Projecte final de l'assignatura de Realitat Virtual del Grau en Multimèdia de la Universitat Oberta de Catalunya (UOC).
 
 Planeta Figures és una aplicació web promocional d'una marca fictícia de figures col·leccionables que combina continguts convencionals amb una experiència de realitat virtual.
