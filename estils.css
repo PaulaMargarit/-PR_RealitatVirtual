@@ -1,0 +1,160 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Festive&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
+
+html{
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+h2{
+    color: #A65342;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+h3{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Header */
+header{
+    background-color: #A65342;
+    color: #FFF5ED;
+}
+
+.top-header{
+    background-color: #A65342;
+    display: flex;
+    justify-content: space-between;
+    padding:24px;
+    align-items: center;
+    font-size: 16px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo{
+    display: flex;
+    height: 44px;
+    width: auto;
+    object-fit: contain;
+}
+.menu-superior{
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    padding: 0px;
+    margin: 0px;
+}
+.menu-superior a {
+    color: #FFF5ED;
+    text-decoration: none;
+}
+
+.inferior-header{
+    padding-top: 100px ;
+    padding-bottom: 40px;
+    text-align: center;
+    color: #FFF5ED;
+}
+
+/* PAGINA INICI */
+article{
+    padding-top: 12px;
+    padding-bottom: 32px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+/* Descripció */
+.descripcio{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+}
+
+.descripcio p{
+    flex: 2;
+    min-width: 0;
+}
+
+.descripcio img{
+    flex: 1;
+    width: 0;
+    height: auto;
+    display: block;
+
+}
+
+/* Col·lecció */
+.article2_index{
+    background-color: #45332F;
+    color: #FFF5ED;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.card_inici{
+    width: 100%;
+}
+
+/* Footer */
+footer{
+    background-color: #A65342;
+    padding-top: 12px;
+    padding-bottom: 84px;
+    padding-left: 40px;
+    padding-right: 40px;
+    color: #FFF5ED;
+}
+
+.container_footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.xarxes{
+    width: 24px;
+    display: flex;
+    gap: 8px;
+}
+
+.drets{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+.llista_drets{
+    list-style: none;
+}
+
+/* PAGINA COL·LECCIÓ */
+/* Figures */
+.figures{
+    background-color: #EDC5B5;
+}

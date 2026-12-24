@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ca">
+    <!--Establim el tipus de document, i l'enllaç cap al full d'estil CSS-->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estils.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <title>Inici</title>
+    </head>        
+    <body>
+        <header>
+            <!--Part superior del header amb el logo i menú-->
+            <div class="top-header">
+                <div>
+                    <img class="logo" src="recursos/Logo.png" alt="Logo Planeta Figures">
+                </div>
+                <nav>
+                    <ul class="menu-superior"></ulclass>
+                        <li><a href="index.html">Inici</a></li>
+                        <li><a href="colleccio.html">Col·lecció</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <!--Part inferior del header-->
+            <div class="inferior-header">
+                <h1>DESCOBREIX PLANETA FIGURES</h1>
+            </div>
+        </header>
+
+        <main>
+            <!--Primer article: descripció de l'aplicació i imatge-->
+            <article class="article1_index">
+                <h2>DESCRIPCIÓ</h2>
+                    <div class="descripcio">
+                        <p>Planeta Figures és una marca de figures col·leccionables que neix de la imaginació i la creativitat. Cada col·lecció s'inspira en una temàtica diferent i està formada per personatges originals, amb dissenys, colors i personalitats úniques.
+                            Descobreix les nostres col·leccions i endinsa't en el món de Planeta Figures a través d'una experiència virtual interactiva.
+                        </p>
+                        <img src="recursos/planeta_figures.jpg">
+                    </div>
+            </article>
+            <!--Segon article: col·leccions-->
+            <article class="article2_index">
+                <h2>COL·LECCIONS</h2>
+                <div class="container">
+                    <div class="card_inici">
+                        <img src="recursos/magic.jpg">
+                        <h3>Cel màgic</h3>
+                        <p>Descobreix la màgia del cel amb tres personatges inspirats en la Lluna, el Núvol i el Sol.</p>
+                    </div>
+                    <div class="card_inici">
+                        <img src="recursos/bosc.jpg" alt="Cel màgic">
+                        <h3>Bosc encantat</h3>
+                        <p>Endinsa't en un bosc ple de petits animals i personatges inspirats en la natura.</p>
+                    </div>
+                    <div class="card_inici">
+                        <img src="recursos/mari.jpg" alt="Fons marí">
+                        <h3>Món marí</h3>
+                        <p>Submergeix-te en un univers ple de criatures marines i descobreix els misteris de l'oceà.</p>
+                    </div>
+                    <div class="card_inici">
+                        <img src="recursos/fruita.jpg" alt="Fruites: maduixes, cireres, taronja...">
+                        <h3>Univers fruital</h3>
+                        <p>Una col·lecció plena de color i diversió inspirada en les nostres fruites preferides.</p>
+                    </div>
+                </div>  
+            </article>
+            <!--Tercer article: experiència virtual-->
+            <article>
+                <h2>EXPERIÈNCIA VIRTUAL</h2>
+                <iframe
+                    src="SalaPrincipal.html"
+                    width="100%"
+                    height="600"
+                    style="border: 0;"
+                    allow="xr-spatial-tracking"
+                    allowfullscreen>
+                </iframe>
+            </article>
+        </main>
+
+        <!--Peu de pàgina-->
+        <footer>
+            <div class="container_footer">
+                <div>
+                    <h4>Contacta amb nosaltres</h4>
+                    <p>info@planetafigures.com</p>
+                    <p>+34 678 678 654</p>
+                </div>
+                <div>
+                    <h4>Direcció</h4>
+                    <p>C/Passeig de Gracia, 1504, Eixample, 08007 Barcelona</p>
+                </div>
+                <div>
+                    <h4>Segueix-nos</h4>
+                    <div class="xarxes">
+                        <i class="bi bi-instagram "></i>
+                        <i class="bi bi-facebook "></i>
+                        <i class="bi bi-twitter-x "></i>
+                        <i class="bi bi-tiktok"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="drets">
+                <div>
+                    <p>© 2025 Planeta Figures, SL. Tots els drets reservats</p>
+                </div>
+                <ul class="llista_drets">
+                    <li>Política de privacitat</li>
+                    <li>Les meves cookies</li>
+                    <li>Avís legal</li>
+                </ul>
+            </div>    
+        </footer>
+    </body>
+</html>

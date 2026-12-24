@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ca">
+    <!--Establim el tipus de document, i l'enllaç cap al full d'estil CSS-->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estils.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <title>Col·lecció</title>
+    </head>        
+    <body>
+        <header>
+            <!--Part superior del header amb el logo i menú-->
+            <div class="top-header">
+                <div>
+                    <img class="logo" src="recursos/Logo.png" alt="Logo Planeta Figures">
+                </div>
+                <nav>
+                    <ul class="menu-superior"></ulclass>
+                        <li><a href="index.html">Inici</a></li>
+                        <li><a href="colleccio.html">Col·lecció</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <!--Part inferior del header-->
+            <div class="inferior-header">
+                <h1>CEL MÀGIC</h1>
+            </div>
+        </header>
+
+        <main>
+            <article>
+                <h2>DESCRIPCIÓ</h2>
+                    <div>
+                        <p>Cel màgic és la primera col·lecció de Planeta Figures, inspirada en els elements que ens acompanyen quan mirem el cel. Està formada per tres personatges: la Lluna, el Núvol i el Sol.
+                            Amb formes arrodonides, colors suaus i personalitats diferents, aquestes figures ens transporten a un univers ple de màgia, calma i imaginació.
+                        </p>
+                    </div>
+                    <div>
+                        <img>
+                    </div>
+            </article>
+
+            <article class="figures">
+                <h2>FIGURES</h2>
+                <div class="container">
+                    <article>
+                        <img src="recursos/lluna.png">
+                        <h3>Lluna</h3>
+                    </article>
+                    <article>
+                        <img src="recursos/nuvol.png">
+                        <h3>Núvol</h3>
+                    </article>
+                    <article>
+                        <img src="recursos/sol.png">
+                        <h3>Sol</h3>
+                    </article>
+                </div>  
+            </article>
+
+            <article>
+                <h2>EXPERIÈNCIA VIRTUAL</h2>
+                <iframe
+                    src="recursos/cel.html"
+                    width="100%"
+                    height="600"
+                    style="border: 0;"
+                    allow="xr-spatial-tracking"
+                    allowfullscreen>
+                </iframe>
+            </article>
+        </main>
+
+        <footer>
+            <div class="container_footer">
+                <div>
+                    <h4>Contacta amb nosaltres</h4>
+                    <p>info@planetafigures.com</p>
+                    <p>+34 678 678 654</p>
+                </div>
+                <div>
+                    <h4>Direcció</h4>
+                    <p>C/Passeig de Gracia, 1504, Eixample, 08007 Barcelona</p>
+                </div>
+                <div>
+                    <h4>Segueix-nos</h4>
+                    <div class="xarxes">
+                        <i class="bi bi-instagram "></i>
+                        <i class="bi bi-facebook "></i>
+                        <i class="bi bi-twitter-x "></i>
+                        <i class="bi bi-tiktok"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="drets">
+                <div>
+                    <p>© 2025 Planeta Figures, SL. Tots els drets reservats</p>
+                </div>
+                <ul class="llista_drets">
+                    <li>Política de privacitat</li>
+                    <li>Les meves cookies</li>
+                    <li>Avís legal</li>
+                </ul>
+            </div>    
+        </footer>
+    </body>
+</html>
