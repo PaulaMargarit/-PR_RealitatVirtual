@@ -26,5 +26,15 @@ https://paulamargarit.github.io/-PR_RealitatVirtual/
 - Blender
 - GitHub Pages
 
+### Imatges
+- Magnific: imatges utilitzades a la pàgina web.
+- ChatGPT: generació del logotip de Planeta Figures.
+
+### Recursos de creació pròpia
+- Figures tridimensionals i pedestals modelats amb Blender.
+- Imatge panoràmica de 360º creada amb Blender.
+- Disseny i desenvolupament de la pàgina web.
+- Escenes virtuals, animacions i interaccions.
+
 ## Autora
 Paula Margarit Corominas
